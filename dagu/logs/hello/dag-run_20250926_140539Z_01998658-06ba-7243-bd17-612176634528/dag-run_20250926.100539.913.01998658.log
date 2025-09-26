@@ -1,0 +1,11 @@
+time=2025-09-26T10:05:39.932-04:00 level=INFO msg="Detected docker-in-docker environment, using sleep for keepalive" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528
+time=2025-09-26T10:05:39.935-04:00 level=INFO msg="Creating a new container" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 platform="{Architecture:arm64 OS:linux OSVersion: OSFeatures:[] Variant:}" image=python:3.11 pullPolicy=missing shouldPull=true
+time=2025-09-26T10:05:39.935-04:00 level=INFO msg="Pulling the image \"python:3.11\"" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528
+time=2025-09-26T10:05:43.444-04:00 level=INFO msg="Successfully pulled the image \"python:3.11\"" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528
+time=2025-09-26T10:09:25.814-04:00 level=INFO msg="Container ready (running)" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 id=e521b10ed4fffd2320b05f4f02d8f9e509972d6cb1be33c1b9439a72fb880951
+time=2025-09-26T10:09:25.815-04:00 level=INFO msg="dag-run started" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 name=hello dagRunId=01998658-06ba-7243-bd17-612176634528 attemptID=11981e params=[]
+time=2025-09-26T10:09:25.817-04:00 level=INFO msg="Step started" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 step=container_1
+time=2025-09-26T10:09:25.818-04:00 level=INFO msg="Step finished" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 step=container_1 status=running
+time=2025-09-26T10:09:26.330-04:00 level=INFO msg="Step finished" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 step=container_1 status=failed
+time=2025-09-26T10:09:26.423-04:00 level=INFO msg="dag-run finished" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 name=hello dagRunId=01998658-06ba-7243-bd17-612176634528 attemptID=11981e status=failed startedAt=2025-09-26T10:05:39-04:00 finishedAt=2025-09-26T10:09:26-04:00
+time=2025-09-26T10:09:26.507-04:00 level=ERROR msg="Failed to execute dag-run" dag=hello dagRunId=01998658-06ba-7243-bd17-612176634528 err="failed to execute step \"container_1\": exec failed with exit code: 2"

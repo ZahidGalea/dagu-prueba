@@ -1,0 +1,7 @@
+container:
+  image: dagu-prueba-python-etl:latest
+  workingDir: /app
+
+steps:
+  - python ejemplo_etl.py
+  - python ejemplo_etl.py 

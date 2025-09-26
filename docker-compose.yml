@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  python-etl:
+    build:
+      context: ./etl
+      dockerfile: Dockerfile
+    container_name: python-etl
+    networks:
+      - etl-network
+    restart: unless-stopped
+
+  dagu:
+    image: ghcr.io/dagu-org/dagu:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - DAGU_TZ=America/New_York
+      - DAGU_PORT=8080 # optional. default is 8080
+      - DAGU_HOME=/dagu # optional.
+      - PUID=1000 # optional. default is 1000
+      - PGID=1000 # optional. default is 1000
+    volumes:
+      - ./dagu:/dagu
+      - /var/run/docker.sock:/var/run/docker.sock
+    entrypoint: [ ] # Override default entrypoint
+    user: "0:0"    # Run as root for Docker access
+    
+    networks:
+      - etl-network
+    depends_on:
+      - python-etl
+
+networks:
+  etl-network:
+    driver: bridge

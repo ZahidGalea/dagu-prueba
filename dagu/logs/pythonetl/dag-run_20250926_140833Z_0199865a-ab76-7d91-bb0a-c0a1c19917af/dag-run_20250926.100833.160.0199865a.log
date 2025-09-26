@@ -1,0 +1,11 @@
+time=2025-09-26T10:08:33.182-04:00 level=INFO msg="Detected docker-in-docker environment, using sleep for keepalive" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af
+time=2025-09-26T10:08:33.187-04:00 level=INFO msg="Creating a new container" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af platform="{Architecture:arm64 OS:linux OSVersion: OSFeatures:[] Variant:}" image=dagu-prueba-python-etl:latest pullPolicy=missing shouldPull=false
+time=2025-09-26T10:08:33.804-04:00 level=INFO msg="Container ready (running)" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af id=453298fc7cccaeaf870a2248fce31f8f3175ed74ee198a4eaf99725167c7b0a5
+time=2025-09-26T10:08:33.805-04:00 level=INFO msg="dag-run started" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af name=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af attemptID=d4c159 params=[]
+time=2025-09-26T10:08:33.807-04:00 level=INFO msg="Step started" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_1
+time=2025-09-26T10:08:33.811-04:00 level=INFO msg="Step finished" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_1 status=running
+time=2025-09-26T10:08:34.329-04:00 level=INFO msg="Step finished" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_1 status=finished
+time=2025-09-26T10:08:34.417-04:00 level=INFO msg="Step started" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_2
+time=2025-09-26T10:08:34.422-04:00 level=INFO msg="Step finished" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_2 status=running
+time=2025-09-26T10:08:34.945-04:00 level=INFO msg="Step finished" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af step=container_2 status=finished
+time=2025-09-26T10:08:35.025-04:00 level=INFO msg="dag-run finished" dag=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af name=pythonetl dagRunId=0199865a-ab76-7d91-bb0a-c0a1c19917af attemptID=d4c159 status=finished startedAt=2025-09-26T10:08:33-04:00 finishedAt=2025-09-26T10:08:35-04:00

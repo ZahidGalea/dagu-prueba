@@ -1,0 +1,22 @@
+🚀 Iniciando proceso ETL...
+----------------------------------------
+🔄 Extrayendo datos...
+📊 Datos extraídos: 5 registros
+⚙️  Transformando datos...
+🔧 Datos transformados: 5 registros
+💾 Cargando datos...
+✅ Datos guardados en: /data/datos_procesados.csv
+✅ Datos guardados en: /data/datos_procesados.json
+----------------------------------------
+✨ Proceso ETL completado exitosamente!
+📁 Archivos generados:
+   - /data/datos_procesados.csv
+   - /data/datos_procesados.json
+
+📋 Muestra de datos procesados:
+   id   nombre  edad     ciudad                   timestamp categoria_edad
+0   1    Alice    25     Madrid  2025-09-26T14:08:34.059055          Joven
+1   2      Bob    30  Barcelona  2025-09-26T14:08:34.059060         Adulto
+2   3  Charlie    35   Valencia  2025-09-26T14:08:34.059061         Adulto
+3   4    Diana    28    Sevilla  2025-09-26T14:08:34.059062          Joven
+4   5      Eve    32     Bilbao  2025-09-26T14:08:34.059065         Adulto
